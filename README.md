@@ -1,23 +1,24 @@
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&perline=6" />
+</p>
+
 ## 🤖 Data Science & AI
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,jupyter,keras&perline=6" />
 </p>
-<!--
-**ankitadebnath14/ankitadebnath14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## ⚙️ Development Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,streamlit,docker&perline=6" />
+</p>
+
+## 🌐 Database & Web Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,html,css,react,mongodb,flask&perline=6" />
+</p>
