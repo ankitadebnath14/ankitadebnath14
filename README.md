@@ -14,7 +14,7 @@
 ## ⚙️ Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,streamlit,docker&perline=6" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,docker&perline=6" />
 </p>
 
 ## 🌐 Database & Web Development
